@@ -1,0 +1,101 @@
+
+/* General Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9
+}
+
+/* Navigation Bar */
+
+.navbar {
+    background: linear-gradient(90deg, #172554, #1e40af);
+    padding: 15px 30px;
+    text-align: center;
+    box-shadow: 0 4px 10px gray;
+}
+
+/* Website Logo */
+
+.logo {
+    color: white;
+    display: inline-block;
+    margin: 10px 20px;
+    font-size: 26px;
+}
+
+/* Welcome Text */
+
+.tagline {
+    color: #fbbf24;
+    display: inline-block;
+    margin: 10px 20px;
+    font-weight: bold;
+}
+
+/* Navigation Links */
+
+.links {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.links a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 12px 22px;
+    margin: 5px;
+    background-color: #263b69;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+/* Active Link */
+
+.links a.active {
+    background-color: #f59e0b;
+    color: #172554;
+}
+
+/* Hover Effect */
+
+.links a:hover {
+    background-color: #f59e0b;
+    color: #172554;
+}
+
+/* Welcome Section */
+
+.welcome {
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.welcome h1 {
+    color: #172554;
+    font-size: 36px;
+}
+
+.welcome p {
+    color: #475569;
+    font-size: 18px;
+}
+
+/* Button */
+
+button {
+    background-color: #f59e0b;
+    color: #172554;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: #172554;
+    color: white;
+}

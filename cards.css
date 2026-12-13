@@ -1,0 +1,102 @@
+
+
+/* General Styling */
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+/* Heading Section */
+
+.heading {
+    text-align: center;
+    padding: 30px;
+}
+
+.heading h1 {
+    color: #172554;
+    font-size: 32px;
+}
+
+.heading p {
+    color: #64748b;
+    font-size: 18px;
+}
+
+/* Flexbox Container */
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    flex-wrap: wrap;
+    padding: 30px;
+}
+
+/* Card Styling */
+
+.card {
+    width: 250px;
+    padding: 25px;
+    background-color: white;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+/* Card Hover Effect */
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Icon Styling */
+
+.icon {
+    width: 65px;
+    height: 65px;
+    line-height: 65px;
+    margin: 0 auto 15px;
+    border-radius: 50%;
+    font-size: 25px;
+    font-weight: bold;
+    background-color: #e0e7ff;
+    color: #1e40af;
+}
+
+/* Card Headings */
+
+.card h2 {
+    color: #172554;
+}
+
+/* Card Paragraphs */
+
+.card p {
+    color: #64748b;
+    line-height: 1.6;
+}
+
+/* Card Links */
+
+.card a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background-color: #1e40af;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.card a:hover {
+    background-color: #f59e0b;
+    color: #172554;
+}
+

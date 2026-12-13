@@ -1,0 +1,107 @@
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Doctor Appointment</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>HealthCare Hospital</h1>
+        <p>Book Your Doctor Appointment</p>
+    </header>
+
+    <main class="appointment-container">
+
+        <h2>Appointment Booking Form</h2>
+
+        <form action="#" method="get">
+
+            <div class="appointment-grid">
+
+                <div class="form-group">
+                    <label for="name">Patient Name</label>
+                    <input type="text" id="name"
+                           name="patientName"
+                           placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email"
+                           name="email"
+                           placeholder="Enter your email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone"
+                           name="phone"
+                           placeholder="Enter 10 digit number"
+                           pattern="[0-9]{10}" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="specialization">Specialization</label>
+                    <select id="specialization"
+                            name="specialization" required>
+                        <option value="">Select Specialization</option>
+                        <option>Cardiology</option>
+                        <option>Dermatology</option>
+                        <option>Neurology</option>
+                        <option>Pediatrics</option>
+                        <option>Orthopedics</option>
+                    </select>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="doctor">Select Doctor</label>
+                    <select id="doctor" name="doctor" required>
+                        <option value="">Select Doctor</option>
+                        <option>Dr. Ravi Kumar - Cardiology - ₹800</option>
+                        <option>Dr. Priya Sharma - Dermatology - ₹600</option>
+                        <option>Dr. Arjun Reddy - Neurology - ₹1000</option>
+                        <option>Dr. Sneha Rao - Pediatrics - ₹500</option>
+                        <option>Dr. Kiran Kumar - Orthopedics - ₹700</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="date">Appointment Date</label>
+                    <input type="date" id="date"
+                           name="appointmentDate" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="time">Appointment Time</label>
+                    <input type="time" id="time"
+                           name="appointmentTime" required>
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="reason">Reason for Appointment</label>
+                    <textarea id="reason" name="reason"
+                              rows="4"
+                              placeholder="Enter your health concern"
+                              required></textarea>
+                </div>
+
+            </div>
+
+            <button type="submit">Book Appointment</button>
+
+        </form>
+
+        <p class="appointment-back">
+            <a href="index.html">Back to Login</a>
+        </p>
+
+    </main>
+
+</body>
+</html>
